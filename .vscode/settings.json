@@ -1,0 +1,27 @@
+{
+  "dart.analysisExcludedFolders": [
+    "build",
+    ".dart_tool",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "files.exclude": {
+    "**/.git": true,
+    "**/.DS_Store": true,
+    "build/": true,
+    ".dart_tool/": true
+  },
+  "search.exclude": {
+    "build/": true,
+    ".dart_tool/": true
+  },
+  "dart.debugExternalPackageLibraries": false,
+  "dart.debugSdkLibraries": false,
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit"
+  },
+  "java.configuration.updateBuildConfiguration": "automatic"
+}

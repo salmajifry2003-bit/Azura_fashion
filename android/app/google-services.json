@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "324380392666",
+    "project_id": "azura-fashion-mobile-app",
+    "storage_bucket": "azura-fashion-mobile-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:324380392666:android:06e85fcbfde303d50939e3",
+        "android_client_info": {
+          "package_name": "com.example.azura_fashion"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "324380392666-stcuhhvd5dl7anij94r7ans44p9a7n8u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.azura_fashion",
+            "certificate_hash": "39ea2d0efa719bc3f64316720fcb83201bc364be"
+          }
+        },
+        {
+          "client_id": "324380392666-3a4js268hfbu5jvcmdpgg03qn2bbe49j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpk3cHHa8YjFWYCPJ3WRsUejHkIjFU8Mk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "324380392666-3a4js268hfbu5jvcmdpgg03qn2bbe49j.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "324380392666-f6h0fttq9jn8ntmep0l8suv6rih0q2as.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.azuraFashion"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
